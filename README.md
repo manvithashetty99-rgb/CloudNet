@@ -38,7 +38,7 @@ Open **[http://localhost:8000](http://localhost:8000)** in your browser.
 ### Option 1: Render (Recommended - Free)
 1. Push this repository to your GitHub account:
    ```bash
-   git remote add origin https://github.com/<your-username>/cloud-net.git
+   https://github.com/manvithashetty99-rgb/CloudNet.git
    git push -u origin main
    ```
 2. Log into [Render.com](https://render.com) and click **New + > Web Service**.
