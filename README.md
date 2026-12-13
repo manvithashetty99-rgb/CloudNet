@@ -27,7 +27,7 @@ Cloud Net is a real-time observability and autonomous remediation platform inspi
 pip install -r requirements.txt
 
 # 2. Start the FastAPI server
-uvicorn web_dashboard.server:app --host 0.0.0.0 --port 8000
+uvicorn backend.server:app --host 0.0.0.0 --port 8000
 ```
 Open **[http://localhost:8000](http://localhost:8000)** in your browser.
 
@@ -45,7 +45,7 @@ Open **[http://localhost:8000](http://localhost:8000)** in your browser.
 3. Select your repository. Render will automatically detect `render.yaml` and configure:
    - **Environment**: Python 3
    - **Build Command**: `pip install -r requirements.txt`
-   - **Start Command**: `uvicorn web_dashboard.server:app --host 0.0.0.0 --port $PORT`
+   - **Start Command**: `uvicorn backend.server:app --host 0.0.0.0 --port $PORT`
 4. Click **Deploy**. Your app will be live at `https://<service-name>.onrender.com` with free automatic SSL.
 
 ---
