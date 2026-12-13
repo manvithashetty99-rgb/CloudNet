@@ -1,0 +1,22 @@
+EventId,Template
+E1,Receiving block blk_<*> src: <*> dest: <*>
+E2,BLOCK* NameSystem.allocateBlock: <*> blk_<*>
+E3,PacketResponder <*> for block blk_<*> terminating
+E4,Received block blk_<*> of size <*> from <*>
+E5,BLOCK* NameSystem.addStoredBlock: blockMap updated
+E6,Received block blk_<*> src: <*> dest: <*> of size <*>
+E7,Transmitted block blk_<*> to <*>
+E10,Served block blk_<*> to <*>
+E11,BLOCK* ask <*> to replicate blk_<*> to datanode(s)
+E12,Starting thread to transfer block blk_<*> to <*>
+E13,Verification succeeded for blk_<*>
+E16,writeBlock blk_<*> exception java.io.IOException: Could not read stream
+E17,Deleting block blk_<*> file <*>
+E18,Receiving empty packet for block blk_<*>
+E19,receiveBlock Exception java.io.IOException: Connection reset by peer
+E21,Redundant addStoredBlock request received
+E34,BLOCK* NameSystem.delete: blk_<*> added to invalidSet
+E35,Unexpected error deleting block: BlockInfo not found in volumeMap
+E36,addStoredBlock request received But block does not belong to any file
+E37,Got exception while serving blk_<*> to <*>
+E46,PendingReplicationMonitor timed out block blk_<*>
